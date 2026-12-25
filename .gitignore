@@ -1,0 +1,55 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# Dependencies
+node_modules
+.pnp
+.pnp.js
+
+# Local env files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Testing
+coverage
+
+# Turbo
+.turbo
+
+# Vercel
+.vercel
+
+# Build Outputs
+.next/
+out/
+build
+dist
+
+
+# Debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Misc
+.DS_Store
+*.pem
+
+# Python
+.venv
+__pycache__/
+*.egg-info
+.pytest_cache
+
+# conversations from the public chat demo
+data/chat/
+
+# Generated data: episode logs, SFT exports (published at huggingface.co/datasets/rlkit/orderagent-sft)
+data/episodes/
+data/sft/
+
+# Large binaries: generated menu pictures (scripts/generate_menu_images.py) and the source menu photos
+data/menu_images/
+data/image*.png

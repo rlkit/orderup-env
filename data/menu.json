@@ -1,0 +1,404 @@
+{
+  "restaurant": "OrderUp Kitchen",
+  "currency": "INR",
+  "source": [
+    "data/image.png",
+    "data/image copy.png"
+  ],
+  "sizes": {
+    "single": "S on the menu",
+    "full": "Full",
+    "family": "Family"
+  },
+  "categories": [
+    {
+      "id": "veg-biryani-pulav",
+      "name": "Veg Biryani / Pulav"
+    },
+    {
+      "id": "non-veg-biryani",
+      "name": "Non Veg Biryani"
+    },
+    {
+      "id": "non-veg-pulav",
+      "name": "Non Veg Pulav"
+    },
+    {
+      "id": "non-veg-starters",
+      "name": "Non Veg Starters"
+    },
+    {
+      "id": "extras",
+      "name": "Extras"
+    }
+  ],
+  "availability_rules": {
+    "mutton": {
+      "days": [
+        "wed",
+        "fri",
+        "sun"
+      ],
+      "menu_text": "Mutton – Wed | Fri | Sun"
+    },
+    "pulav": {
+      "days": [
+        "mon",
+        "tue",
+        "thu",
+        "sat"
+      ],
+      "menu_text": "Pulav – Mon | Tue | Thu | Sat"
+    }
+  },
+  "notes": [
+    "Please inform us if you require Single Masala."
+  ],
+  "items": [
+    {
+      "id": "paneer-pulav",
+      "name": "Paneer Pulav",
+      "category": "veg-biryani-pulav",
+      "diet": "veg",
+      "protein": "paneer",
+      "prices": {
+        "single": 240,
+        "full": 390,
+        "family": 690
+      },
+      "availability_rules": [
+        "pulav"
+      ],
+      "description": "Fragrant pulav rice cooked with cubes of paneer.",
+      "unverified": "Full price is hard to read in the photo; 390 is the best reading.",
+      "image": "data/menu_images/paneer-pulav.png"
+    },
+    {
+      "id": "mixed-veg-biryani",
+      "name": "Mixed Veg Biryani",
+      "category": "veg-biryani-pulav",
+      "diet": "veg",
+      "protein": "vegetables",
+      "prices": {
+        "single": 200,
+        "full": 360,
+        "family": 690
+      },
+      "availability_rules": [],
+      "description": "Biryani rice cooked with mixed vegetables.",
+      "image": "data/menu_images/mixed-veg-biryani.png"
+    },
+    {
+      "id": "chicken-dum-biryani",
+      "name": "Chicken Dum Biryani",
+      "category": "non-veg-biryani",
+      "diet": "non-veg",
+      "protein": "chicken",
+      "prices": {
+        "single": 220,
+        "full": 360,
+        "family": 690
+      },
+      "availability_rules": [],
+      "description": "Chicken and rice slow-cooked together in a sealed pot.",
+      "image": "data/menu_images/chicken-dum-biryani.png"
+    },
+    {
+      "id": "chicken-fry-piece-biryani",
+      "name": "Chicken Fry Piece Biryani",
+      "category": "non-veg-biryani",
+      "diet": "non-veg",
+      "protein": "chicken",
+      "prices": {
+        "single": 250,
+        "full": 390,
+        "family": 730
+      },
+      "availability_rules": [],
+      "description": "Biryani rice topped with fried chicken pieces.",
+      "image": "data/menu_images/chicken-fry-piece-biryani.png"
+    },
+    {
+      "id": "factory-special-chicken-biryani",
+      "name": "Factory Spl Chicken Biryani",
+      "category": "non-veg-biryani",
+      "diet": "non-veg",
+      "protein": "chicken",
+      "prices": {
+        "single": 280,
+        "full": 390,
+        "family": 780
+      },
+      "availability_rules": [],
+      "description": "The house special: biryani rice with boneless special chicken.",
+      "image": "data/menu_images/factory-special-chicken-biryani.png"
+    },
+    {
+      "id": "mutton-dum-biryani",
+      "name": "Mutton Dum Biryani",
+      "category": "non-veg-biryani",
+      "diet": "non-veg",
+      "protein": "mutton",
+      "prices": {
+        "single": 390,
+        "full": 590,
+        "family": 940
+      },
+      "availability_rules": [
+        "mutton"
+      ],
+      "description": "Mutton and rice slow-cooked together in a sealed pot.",
+      "image": "data/menu_images/mutton-dum-biryani.png"
+    },
+    {
+      "id": "mutton-ghee-roast-biryani",
+      "name": "Mutton Ghee Roast Biryani",
+      "category": "non-veg-biryani",
+      "diet": "non-veg",
+      "protein": "mutton",
+      "prices": {
+        "single": 450,
+        "full": 620,
+        "family": 980
+      },
+      "availability_rules": [
+        "mutton"
+      ],
+      "description": "Biryani rice topped with mutton roasted in ghee.",
+      "image": "data/menu_images/mutton-ghee-roast-biryani.png"
+    },
+    {
+      "id": "prawns-fry-biryani",
+      "name": "Prawns Fry Biryani",
+      "category": "non-veg-biryani",
+      "diet": "non-veg",
+      "protein": "prawns",
+      "prices": {
+        "single": 450,
+        "full": 620,
+        "family": 980
+      },
+      "availability_rules": [],
+      "description": "Biryani rice topped with fried prawns.",
+      "unverified": "The price line is cut off at the edge of the photo. Single (450) is a guess; Full and Family are partly visible.",
+      "image": "data/menu_images/prawns-fry-biryani.png"
+    },
+    {
+      "id": "chicken-fry-piece-pulav",
+      "name": "Chicken Fry Piece Pulav",
+      "category": "non-veg-pulav",
+      "diet": "non-veg",
+      "protein": "chicken",
+      "prices": {
+        "single": 250,
+        "full": 390,
+        "family": 730
+      },
+      "availability_rules": [
+        "pulav"
+      ],
+      "description": "Pulav rice topped with fried chicken pieces.",
+      "image": "data/menu_images/chicken-fry-piece-pulav.png"
+    },
+    {
+      "id": "factory-special-pulav",
+      "name": "Factory Special Pulav",
+      "category": "non-veg-pulav",
+      "diet": "non-veg",
+      "protein": "chicken",
+      "prices": {
+        "single": 280,
+        "full": 390,
+        "family": 780
+      },
+      "availability_rules": [
+        "pulav"
+      ],
+      "description": "The house special pulav with boneless special chicken.",
+      "image": "data/menu_images/factory-special-pulav.png"
+    },
+    {
+      "id": "mutton-fry-pulav",
+      "name": "Mutton Fry Pulav",
+      "category": "non-veg-pulav",
+      "diet": "non-veg",
+      "protein": "mutton",
+      "prices": {
+        "single": 390,
+        "full": 590,
+        "family": 940
+      },
+      "availability_rules": [
+        "pulav"
+      ],
+      "description": "Pulav rice topped with fried mutton.",
+      "image": "data/menu_images/mutton-fry-pulav.png",
+      "unverified": "The menu's mutton days (Wed, Fri, Sun) and pulav days (Mon, Tue, Thu, Sat) never overlap, so it does not say when this dish is served. Pulav days are assumed."
+    },
+    {
+      "id": "special-fried-egg-pulav",
+      "name": "Special Fried Egg Pulav",
+      "category": "non-veg-pulav",
+      "diet": "non-veg",
+      "protein": "egg",
+      "prices": {
+        "single": 200,
+        "full": 360,
+        "family": 690
+      },
+      "availability_rules": [
+        "pulav"
+      ],
+      "description": "Pulav rice with fried egg.",
+      "image": "data/menu_images/special-fried-egg-pulav.png"
+    },
+    {
+      "id": "chicken-fry-andhra",
+      "name": "Chicken Fry (Andhra Style)",
+      "category": "non-veg-starters",
+      "diet": "non-veg",
+      "protein": "chicken",
+      "price": 300,
+      "availability_rules": [],
+      "description": "Spicy Andhra-style dry-fried chicken.",
+      "image": "data/menu_images/chicken-fry-andhra.png"
+    },
+    {
+      "id": "factory-special-chicken-boneless",
+      "name": "Factory Special Chicken (Boneless)",
+      "category": "non-veg-starters",
+      "diet": "non-veg",
+      "protein": "chicken",
+      "price": 300,
+      "availability_rules": [],
+      "description": "The house special boneless chicken starter.",
+      "image": "data/menu_images/factory-special-chicken-boneless.png"
+    },
+    {
+      "id": "chicken-65",
+      "name": "Chicken 65",
+      "category": "non-veg-starters",
+      "diet": "non-veg",
+      "protein": "chicken",
+      "price": 300,
+      "availability_rules": [],
+      "description": "Deep-fried spiced chicken bites.",
+      "image": "data/menu_images/chicken-65.png"
+    },
+    {
+      "id": "chilly-chicken",
+      "name": "Chilly Chicken",
+      "category": "non-veg-starters",
+      "diet": "non-veg",
+      "protein": "chicken",
+      "price": 300,
+      "availability_rules": [],
+      "description": "Fried chicken tossed with chillies, onion and capsicum.",
+      "image": "data/menu_images/chilly-chicken.png"
+    },
+    {
+      "id": "chicken-manchurian",
+      "name": "Chicken Manchurian",
+      "category": "non-veg-starters",
+      "diet": "non-veg",
+      "protein": "chicken",
+      "price": 300,
+      "availability_rules": [],
+      "description": "Fried chicken in a tangy Indo-Chinese sauce.",
+      "image": "data/menu_images/chicken-manchurian.png"
+    },
+    {
+      "id": "mutton-fry",
+      "name": "Mutton Fry",
+      "category": "non-veg-starters",
+      "diet": "non-veg",
+      "protein": "mutton",
+      "price": 370,
+      "availability_rules": [
+        "mutton"
+      ],
+      "description": "Dry-fried spiced mutton.",
+      "image": "data/menu_images/mutton-fry.png"
+    },
+    {
+      "id": "mutton-ghee-roast",
+      "name": "Mutton Ghee Roast",
+      "category": "non-veg-starters",
+      "diet": "non-veg",
+      "protein": "mutton",
+      "price": 450,
+      "availability_rules": [
+        "mutton"
+      ],
+      "description": "Mutton roasted in ghee with a thick masala.",
+      "image": "data/menu_images/mutton-ghee-roast.png"
+    },
+    {
+      "id": "prawns-fry",
+      "name": "Prawns Fry",
+      "category": "non-veg-starters",
+      "diet": "non-veg",
+      "protein": "prawns",
+      "price": 370,
+      "availability_rules": [],
+      "description": "Dry-fried spiced prawns.",
+      "image": "data/menu_images/prawns-fry.png"
+    },
+    {
+      "id": "boiled-egg",
+      "name": "Boiled egg",
+      "category": "extras",
+      "diet": "non-veg",
+      "protein": "egg",
+      "price": 10,
+      "availability_rules": [],
+      "description": "One boiled egg.",
+      "image": "data/menu_images/boiled-egg.png"
+    },
+    {
+      "id": "extra-piece",
+      "name": "Extra piece",
+      "category": "extras",
+      "diet": "non-veg",
+      "protein": "chicken",
+      "price": 80,
+      "availability_rules": [],
+      "description": "One extra piece of meat.",
+      "unverified": "The menu does not say which meat the extra piece is; chicken is assumed.",
+      "image": "data/menu_images/extra-piece.png"
+    },
+    {
+      "id": "extra-rice",
+      "name": "Extra rice",
+      "category": "extras",
+      "diet": "veg",
+      "protein": null,
+      "price": 140,
+      "availability_rules": [],
+      "description": "An extra portion of rice.",
+      "image": "data/menu_images/extra-rice.png"
+    },
+    {
+      "id": "cool-drink",
+      "name": "Cool drinks",
+      "category": "extras",
+      "diet": "veg",
+      "protein": null,
+      "price": 20,
+      "availability_rules": [],
+      "description": "A soft drink.",
+      "image": "data/menu_images/cool-drink.png"
+    },
+    {
+      "id": "water-bottle-500ml",
+      "name": "Water bottle (500ml)",
+      "category": "extras",
+      "diet": "veg",
+      "protein": null,
+      "price": 10,
+      "availability_rules": [],
+      "description": "A 500 ml bottle of water.",
+      "image": "data/menu_images/water-bottle-500ml.png"
+    }
+  ]
+}
