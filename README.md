@@ -2,7 +2,7 @@
 
 OrderUp is an RL environment and SFT data pipeline for training an agent that takes restaurant orders. One model takes the order with tools, another plays a customer with a hidden order, and the environment scores the cart at the end. See [`SCOPE.md`](SCOPE.md) for what the repo covers and [`DATA_FORMAT.md`](DATA_FORMAT.md) for the files it writes.
 
-- Write-up: [OrderUp: an RL environment where a model plays the customer](https://rlkit.github.io/research-in-public/orderup/)
+- Write-up: [OrderUp: an RL environment for building a restaurant chatbot](https://rlkit.github.io/research-in-public/orderup/)
 - Data generated with it: [rlkit/orderagent-sft](https://huggingface.co/datasets/rlkit/orderagent-sft)
 
 Not in this repository: episode logs and SFT exports (`data/episodes/`, `data/sft/`), the generated menu pictures (`data/menu_images/`) and the source menu photos. The commands below recreate the first three.
